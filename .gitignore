@@ -1,0 +1,18 @@
+# Environment variables (keeps API keys safe)
+.env
+
+# Local offline audio & audit cache
+cache/
+*.mp3
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
